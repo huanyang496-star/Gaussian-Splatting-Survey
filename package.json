@@ -1,0 +1,17 @@
+{
+  "name": "gaussian-splatting-survey",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.0.0",
+    "three": "^0.132.2",
+    "threepipe": "^1.0.0"
+  },
+  "devDependencies": {
+    "vite": "^2.0.0"
+  }
+}
